@@ -18,3 +18,6 @@ source-metadata.json
 /.waveform-cache/
 /.media/
 /renders/
+
+# Finished MP4s collected by the handoff setup (local only)
+/finished-videos/

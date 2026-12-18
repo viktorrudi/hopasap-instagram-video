@@ -24,7 +24,7 @@ npx --yes hyperframes@0.9.96 preview --stop         # when done
 
 Both previews can run at the same time; each gets its own port.
 
-Handing this to someone with an AI coding agent? Give them [`HANDOFF.md`](HANDOFF.md).
+Handing this to someone with an AI coding agent? Give them [`HANDOFF.md`](HANDOFF.md). It sets everything up, exports both finished videos into `finished-videos/` and explains the difference between the finished videos and the editable projects.
 
 ## Layout
 
